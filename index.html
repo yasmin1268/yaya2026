@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Yasmin Alves Miranda</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Poppins', sans-serif; background: #fff; color: #111; }
+
+    header { border-bottom: 1px solid #eee; }
+    .container { max-width: 1100px; margin: auto; padding: 20px; }
+    .flex { display: flex; align-items: center; justify-content: space-between; }
+
+    nav a { margin: 0 10px; text-decoration: none; color: #555; }
+    nav a:hover { color: #7c3aed; }
+
+    .btn { padding: 10px 20px; border-radius: 10px; text-decoration: none; display: inline-block; }
+    .btn-purple { background: #7c3aed; color: #fff; }
+    .btn-green { background: #25d366; color: #fff; }
+
+    .hero { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; padding: 60px 20px; align-items: center; }
+
+    .badges span {
+      background: #f3f3f3;
+      padding: 5px 10px;
+      border-radius: 20px;
+      margin-right: 5px;
+      font-size: 12px;
+    }
+
+    h1 { font-size: 40px; margin: 20px 0; }
+    p { color: #555; }
+
+    .hero img { width: 100%; height: 300px; object-fit: cover; border-radius: 20px; }
+
+    section { padding: 50px 20px; }
+    .center { text-align: center; }
+
+    .card {
+      background: #f9f9f9;
+      padding: 20px;
+      border-radius: 15px;
+      margin-top: 20px;
+    }
+
+    .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+
+    form input, form textarea {
+      width: 100%;
+      padding: 12px;
+      margin: 10px 0;
+      border-radius: 10px;
+      border: 1px solid #ccc;
+    }
+
+    form button { width: 100%; border: none; cursor: pointer; }
+
+    @media(max-width: 768px) {
+      .hero { grid-template-columns: 1fr; }
+      .grid { grid-template-columns: 1fr; }
+      nav { display: none; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <div class="container flex">
+      <h2>Yasmin Alves Miranda</h2>
+      <nav>
+        <a href="#about">Sobre</a>
+        <a href="#experience">Experiência</a>
+        <a href="#education">Formação</a>
+        <a href="#contact">Contato</a>
+      </nav>
+      <a href="https://wa.me/5511999999999" target="_blank" class="btn btn-green">WhatsApp</a>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero container">
+    <div>
+      <div class="badges">
+        <span>Auxiliar Comercial</span>
+        <span>Atendimento</span>
+      </div>
+      <h1>Olá, eu sou Yasmin 👋</h1>
+      <p>Profissional com experiência em atendimento presencial e telefônico, focada em qualidade no suporte ao cliente.</p>
+      <br>
+      <a href="#contact" class="btn btn-purple">Entrar em Contato</a>
+    </div>
+
+    <img src="./imagem ya.jpg" alt="Yasmin">
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="container center">
+    <h2>Sobre Mim</h2>
+    <p>Atuo como auxiliar do setor comercial com experiência em atendimento ao cliente e organização de demandas.</p>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience" class="container">
+    <h2 class="center">Experiência Profissional</h2>
+    <div class="card">
+      <h3>Auxiliar do Comercial</h3>
+      <p>Atendimento presencial e telefônico a clientes para solicitação de serviços.</p>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section id="education" class="container">
+    <h2 class="center">Formação</h2>
+    <div class="grid">
+      <div class="card center">
+        <h3>Ensino Médio</h3>
+        <p>Concluído em 2025</p>
+      </div>
+      <div class="card center">
+        <h3>Power BI</h3>
+        <p>Concluído em 2025</p>
+      </div>
+      <div class="card center">
+        <h3>IA e ChatGPT</h3>
+        <p>Cursando</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="container">
+    <h2 class="center">Contato</h2>
+
+    <form onsubmit="sendMessage(event)">
+      <input type="text" placeholder="Seu nome" required>
+      <input type="email" placeholder="Seu email" required>
+      <textarea placeholder="Sua mensagem" required></textarea>
+      <button class="btn btn-purple">Enviar Mensagem</button>
+    </form>
+
+    <div class="center" style="margin-top:20px;">
+      <a href="https://wa.me/5511999999999" target="_blank" class="btn btn-green">Falar no WhatsApp</a>
+    </div>
+  </section>
+
+  <script>
+    function sendMessage(e) {
+      e.preventDefault();
+      alert("Mensagem enviada! (simulação)");
+    }
+  </script>
+
+</body>
+</html>
